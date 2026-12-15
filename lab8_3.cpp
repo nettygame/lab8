@@ -1,8 +1,16 @@
 #include<iostream>
 using namespace std;
 
-char before(char x){
-	//Write your function definition here
+char before(char c){
+
+    if( c < 'A' || c > 'Z'){
+        return '0';
+        
+    }
+    if(c=='A'){
+        return 'Z';
+    }
+    return char(c-1);
 }
 
 int main(){
